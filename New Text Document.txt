@@ -1,0 +1,11 @@
+api.py
+
+pip install uvicorn fastapi torch numpy transforms
+pip install tf-keras
+
+uvicorn api:app --reload
+
+------------------------
+str.py
+
+pip install streamlit
